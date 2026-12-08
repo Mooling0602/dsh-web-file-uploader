@@ -12,12 +12,6 @@ It currently supports web and desktop; support for [dsh-TUI](https://github.com/
 
 If you want to see the plugin's running effects, see in [Gallary](GALLARY.md).
 
-> [!WARNING]
->
-> Recently, because my npm account is still being recovered, I am unable to publish packages. If a package with the same name suddenly appears on npm, please do not download or install it!
->
-> For distribution sources not supported by this project, use them at your own risk! Please report any security issues related to distribution sources in [Issues](https://github.com/Mooling0602/dsh-web-file-uploader/issues).
-
 ## Features
 
 - 📎 Paperclip button in the composer tool row: its style basically matches the button inside DeepSeek Web Chat, with the paperclip rotated 45° to distinguish it from the official built-in feature.
